@@ -1,22 +1,22 @@
-import 'dart:ffi';
-
 import 'package:flutter/material.dart';
-import 'package:movies_app/Models/movie_model.dart';
-import 'package:movies_app/Provider/crad_provider.dart';
-import 'package:movies_app/Provider/movie_provider_getalll.dart';
+import 'package:library_app/Models/movie_model.dart';
+import 'package:library_app/Provider/crad_provider.dart';
+import 'package:library_app/Provider/movie_provider_getalll.dart';
+
 import 'package:provider/provider.dart';
 
 class Update extends StatelessWidget {
   final Movies movie;
   final Seats seat;
-  TextEditingController contro = TextEditingController();
 
   new({super.key, required this.movie, required this.seat});
 
   @override
   Widget build(BuildContext context) {
-   
-    String newnamecustomer = seat.customerName ?? "";
+    TextEditingController contro = TextEditingController(
+      text: seat.customerName ?? "",
+    );
+
     final object = context.read<CradProvider>();
     final objects = context.read<MovieProviderGetalll>();
     return Scaffold(
@@ -91,9 +91,6 @@ class Update extends StatelessWidget {
 
               SizedBox(height: 10),
               TextField(
-                onChanged: (value) {
-                  newnamecustomer = value;
-                },
                 controller: contro,
                 decoration: InputDecoration(
                   labelText: "Customer Name",
@@ -127,14 +124,14 @@ class Update extends StatelessWidget {
           SizedBox(height: 10),
           ElevatedButton(
             style: ElevatedButton.styleFrom(backgroundColor: Colors.blue),
-            onPressed: () {
+            onPressed: () async {
               object.UpdateBooking(
                 bookingId: seat.bookingId ?? -1,
                 customername: contro.text,
               );
               print(seat.bookingId);
               print(contro.text);
-              objects.GetAll();
+              await objects.GetAll();
               Navigator.pop(context);
             },
             child: Center(

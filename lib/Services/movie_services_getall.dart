@@ -1,5 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:movies_app/Models/movie_model.dart';
+import 'package:library_app/Models/movie_model.dart';
+
 
 class MovieServicesGetall {
   static Dio dio = Dio();

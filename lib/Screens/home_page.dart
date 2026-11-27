@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:movies_app/Provider/movie_provider_getalll.dart';
-import 'package:movies_app/Widget/movies_custom.dart';
+import 'package:library_app/Provider/movie_provider_getalll.dart';
+import 'package:library_app/Widget/movies_custom.dart';
+
 import 'package:provider/provider.dart';
 
 class HomePage extends StatelessWidget {

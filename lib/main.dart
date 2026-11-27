@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:movies_app/Provider/crad_provider.dart';
-import 'package:movies_app/Provider/movie_provider_getalll.dart';
-import 'package:movies_app/Screens/home_page.dart';
+import 'package:library_app/Provider/crad_provider.dart';
+import 'package:library_app/Provider/movie_provider_getalll.dart';
+import 'package:library_app/Screens/home_page.dart';
+
 import 'package:provider/provider.dart';
 
 void main() {

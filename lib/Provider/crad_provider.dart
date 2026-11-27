@@ -1,7 +1,6 @@
 import 'package:flutter/foundation.dart';
-import 'package:movies_app/Models/movie_model.dart';
-
-import 'package:movies_app/Services/crad_services.dart';
+import 'package:library_app/Models/movie_model.dart';
+import 'package:library_app/Services/crad_services.dart';
 
 class CradProvider extends ChangeNotifier {
   MovieModel? movieModel;

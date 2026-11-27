@@ -1,20 +1,20 @@
-import 'dart:ffi';
 
 import 'package:flutter/material.dart';
-import 'package:movies_app/Models/movie_model.dart';
-import 'package:movies_app/Provider/crad_provider.dart';
-import 'package:movies_app/Provider/movie_provider_getalll.dart';
+import 'package:library_app/Models/movie_model.dart';
+import 'package:library_app/Provider/crad_provider.dart';
+import 'package:library_app/Provider/movie_provider_getalll.dart';
 import 'package:provider/provider.dart';
 
 class Add extends StatelessWidget {
   final Movies movie;
   final Seats seat;
-  TextEditingController contro = TextEditingController();
+  
 
   new({super.key, required this.movie, required this.seat});
 
   @override
   Widget build(BuildContext context) {
+    final contro = TextEditingController();
     final object = context.read<CradProvider>();
     final objects = context.read<MovieProviderGetalll>();
     String newtext = "";
@@ -90,10 +90,6 @@ class Add extends StatelessWidget {
 
               SizedBox(height: 10),
               TextField(
-                onChanged: (value) {
-                  newtext = value;
-                },
-
                 controller: contro,
                 decoration: InputDecoration(
                   labelText: "Customer Name",
@@ -135,7 +131,7 @@ class Add extends StatelessWidget {
                   style: ElevatedButton.styleFrom(backgroundColor: Colors.blue),
                   onPressed: () {
                     object.AddBooking(
-                      customername: newtext,
+                      customername: contro.text,
                       movieId: movie.id,
                       seatId: seat.seatId,
                     );

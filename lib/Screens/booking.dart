@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
-import 'package:movies_app/Models/movie_model.dart';
-import 'package:movies_app/Provider/crad_provider.dart';
-import 'package:movies_app/Provider/movie_provider_getalll.dart';
-import 'package:movies_app/Screens/add.dart';
-import 'package:movies_app/Screens/update.dart';
-import 'package:movies_app/Widget/movies_custom.dart';
+import 'package:library_app/Models/movie_model.dart';
+import 'package:library_app/Provider/movie_provider_getalll.dart';
+import 'package:library_app/Screens/add.dart';
+import 'package:library_app/Screens/update.dart';
+import 'package:library_app/Widget/movies_custom.dart';
+
 
 import 'package:provider/provider.dart';
 

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:movies_app/Models/movie_model.dart';
-import 'package:movies_app/Screens/booking.dart';
+import 'package:library_app/Models/movie_model.dart';
+import 'package:library_app/Screens/booking.dart';
 
 class MoviesCustom extends StatelessWidget {
   final Movies movie;
